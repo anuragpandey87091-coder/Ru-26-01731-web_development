@@ -1,1 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anurag Pandey | Creative Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
 
+    <!-- Ambient Background Glows -->
+    <div class="bg-orb orb-1" aria-hidden="true"></div>
+    <div class="bg-orb orb-2" aria-hidden="true"></div>
+
+    <!-- Floating Glass Navigation -->
+    <header class="glass-nav">
+        <nav aria-label="Primary Navigation">
+            <div class="brand">
+                <span class="status-dot" aria-hidden="true"></span>
+                Anurag<span>.dev</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="a11y-bar" role="group" aria-label="Accessibility Controls">
+                <button id="themeToggle" type="button" aria-label="Toggle Light and Dark Theme">☀️ Light</button>
+                <button id="fontToggle" type="button" aria-label="Toggle Larger Text">A+</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" class="container">
+        <!-- Bento Grid Hero & About Me Section -->
+        <section id="about" class="bento-hero reveal">
+            <article class="bento-card profile-card">
+                <div class="photo-ring">
+                    <img src="pic.jpeg" alt="Portrait of Anurag Pandey">
+                </div>
+                <span class="badge-live">● Open to Internships & Collabs</span>
+                <h2>Anurag Pandey</h2>
+                <p class="roll-tag">Roll No: RU-26-01731</p>
+            </article>
+
+            <article class="bento-card intro-card">
+                <p class="eyebrow">B.TECH CSE UNDERGRADUATE • BHILAI</p>
+                <h1>Building modern, <span class="gradient-text">accessible</span> & responsive web experiences.</h1>
+                <p class="bio">
+                    Hi! I am <strong>Anurag Pandey</strong>, a 1st-semester Computer Science & Engineering student at 
+                    <strong>Rungta International Skills University, Bhilai</strong>. I specialize in turning clean code 
+                    into interactive user interfaces using semantic HTML5, modern CSS architectures, and vanilla JavaScript.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary">Get in Touch</a>
+                    <a href="https://github.com/anuragpandey87091-coder" target="_blank" rel="noopener" class="btn-ghost">GitHub Profile ↗</a>
+                </div>
+            </article>
+
+            <article class="bento-card stat-card">
+                <span class="stat-num">05+</span>
+                <p>Web Lab Modules Built & Deployed</p>
+            </article>
+
+            <article class="bento-card stat-card">
+                <span class="stat-num">100%</span>
+                <p>Responsive & WCAG Accessible Design</p>
+            </article>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section-block reveal">
+            <div class="section-head">
+                <p class="eyebrow">ACADEMIC JOURNEY</p>
+                <h2>Education</h2>
+            </div>
+
+            <div class="timeline-grid">
+                <div class="bento-card edu-card active-edu">
+                    <span class="year-pill">2026 – 2030 (Current)</span>
+                    <h3>B.Tech in Computer Science & Engineering</h3>
+                    <p class="inst">Rungta International Skills University, Bhilai</p>
+                    <p class="meta">University Roll No: <strong>RU-26-01731</strong> | 1st Semester</p>
+                </div>
+
+                <div class="bento-card edu-card">
+                    <span class="year-pill">Higher Secondary</span>
+                    <h3>Class XII (Science & Mathematics)</h3>
+                    <p class="inst">CBSE Board</p>
+                    <p class="meta">Core Focus: Mathematics, Physics, Chemistry & Computing</p>
+                </div>
+
+                <div class="bento-card edu-card">
+                    <span class="year-pill">Secondary School</span>
+                    <h3>Class X</h3>
+                    <p class="inst">CBSE Board</p>
+                    <p class="meta">Completed with strong academic foundation</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Skills Section -->
+        <section id="skills" class="section-block reveal">
+            <div class="section-head">
+                <p class="eyebrow">TECH STACK & TOOLS</p>
+                <h2>Skills</h2>
+            </div>
+
+            <div class="filter-tabs" role="tablist" aria-label="Filter skills by category">
+                <button class="tab-btn active" data-filter="all" type="button">All Skills</button>
+                <button class="tab-btn" data-filter="frontend" type="button">Frontend</button>
+                <button class="tab-btn" data-filter="programming" type="button">Programming & Tools</button>
+            </div>
+
+            <div class="skills-bento" id="skillsContainer">
+                <div class="skill-tile" data-category="frontend">
+                    <h3>HTML5</h3>
+                    <p>Semantic structure, SEO & WCAG accessibility</p>
+                </div>
+                <div class="skill-tile" data-category="frontend">
+                    <h3>CSS3 & Bento UI</h3>
+                    <p>Flexbox, CSS Grid, Glassmorphism & Media Queries</p>
+                </div>
+                <div class="skill-tile" data-category="frontend">
+                    <h3>JavaScript (ES6+)</h3>
+                    <p>DOM manipulation, Events & Dynamic UI states</p>
+                </div>
+                <div class="skill-tile" data-category="programming">
+                    <h3>Python</h3>
+                    <p>Logic building, OOP, Data structures & scripting</p>
+                </div>
+                <div class="skill-tile" data-category="programming">
+                    <h3>Git & GitHub</h3>
+                    <p>Version control, Repositories & GitHub Pages deployment</p>
+                </div>
+                <div class="skill-tile" data-category="programming">
+                    <h3>UI/UX & Responsive Design</h3>
+                    <p>Mobile-first layouts & high-contrast typography</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-block reveal">
+            <div class="section-head">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+            </div>
+
+            <div class="contact-bento">
+                <div class="bento-card contact-details">
+                    <h3>Direct Channels</h3>
+                    <p>Have a project idea, coding query, or collaboration opportunity? Reach out anytime.</p>
+
+                    <div class="info-item">
+                        <span>Email</span>
+                        <div class="copy-row">
+                            <a href="mailto:anuragpandey87091@gmail.com" id="emailText">anuragpandey87091@gmail.com</a>
+                            <button type="button" id="copyEmailBtn" class="copy-btn" aria-label="Copy Email Address">Copy</button>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <span>GitHub</span>
+                        <a href="https://github.com/anuragpandey87091-coder" target="_blank" rel="noopener">github.com/anuragpandey87091-coder</a>
+                    </div>
+
+                    <div class="info-item">
+                        <span>Campus</span>
+                        <p>Rungta International Skills University, Bhilai (C.G.)</p>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="bento-card modern-form">
+                    <div class="field">
+                        <label for="senderName">Your Name</label>
+                        <input type="text" id="senderName" required placeholder="e.g., Rahul Sharma">
+                    </div>
+
+                    <div class="field">
+                        <label for="senderEmail">Your Email</label>
+                        <input type="email" id="senderEmail" required placeholder="rahul@example.com">
+                    </div>
+
+                    <div class="field">
+                        <label for="senderMsg">Message</label>
+                        <textarea id="senderMsg" rows="4" required placeholder="Write your message here..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary full-btn">Send Message</button>
+                    <p id="formFeedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="currentYear"></span> Anurag Pandey (RU-26-01731) • Designed & Hosted on GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
